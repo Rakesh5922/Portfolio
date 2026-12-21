@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="line-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#09090B" />
+  <rect width="1280" height="720" fill="url(#bg-glow)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M0 600H1280" />
+    <path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720" />
+  </g>
+
+  <!-- Vector Similarity Rings -->
+  <circle cx="640" cy="360" r="240" stroke="#6366F1" stroke-opacity="0.16" stroke-dasharray="6 8" stroke-width="1.5" />
+  <circle cx="640" cy="360" r="155" stroke="#8B5CF6" stroke-opacity="0.25" stroke-width="1.5" />
+  <circle cx="640" cy="360" r="78" stroke="#A5B4FC" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- Similarity Edges -->
+  <g stroke="url(#line-grad)" stroke-width="2">
+    <line x1="640" y1="360" x2="470" y2="235" />
+    <line x1="640" y1="360" x2="825" y2="245" />
+    <line x1="640" y1="360" x2="865" y2="415" />
+    <line x1="640" y1="360" x2="495" y2="490" />
+    <line x1="640" y1="360" x2="640" y2="160" />
+    <line x1="470" y1="235" x2="320" y2="290" />
+    <line x1="470" y1="235" x2="640" y2="160" />
+    <line x1="825" y1="245" x2="985" y2="200" />
+    <line x1="865" y1="415" x2="1010" y2="495" />
+    <line x1="495" y1="490" x2="345" y2="545" />
+  </g>
+
+  <!-- Outer Cluster Nodes -->
+  <g fill="#18181B" stroke="#6366F1" stroke-width="2">
+    <circle cx="320" cy="290" r="14" />
+    <circle cx="985" cy="200" r="14" />
+    <circle cx="1010" cy="495" r="14" />
+    <circle cx="345" cy="545" r="14" />
+  </g>
+
+  <!-- Mid-ring Nearest Neighbor Nodes -->
+  <g fill="#1E1B4B" stroke="#818CF8" stroke-width="2.5">
+    <circle cx="470" cy="235" r="22" />
+    <circle cx="825" cy="245" r="20" />
+    <circle cx="865" cy="415" r="22" />
+    <circle cx="495" cy="490" r="20" />
+    <circle cx="640" cy="160" r="18" />
+  </g>
+  <g fill="#A5B4FC">
+    <circle cx="470" cy="235" r="6" />
+    <circle cx="825" cy="245" r="5" />
+    <circle cx="865" cy="415" r="6" />
+    <circle cx="495" cy="490" r="5" />
+    <circle cx="640" cy="160" r="5" />
+  </g>
+
+  <!-- Central Query Film Node -->
+  <circle cx="640" cy="360" r="42" fill="#312E81" stroke="#C7D2FE" stroke-width="3" />
+  <polygon points="630,344 660,360 630,376" fill="#FAFAFA" />
+</svg>
