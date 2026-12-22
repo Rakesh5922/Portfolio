@@ -19,7 +19,7 @@ export function Footer() {
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-indigo-500/30 bg-indigo-500/15 font-mono text-xs font-bold text-[var(--text-primary)]">
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-violet-500/30 bg-violet-500/15 font-mono text-xs font-bold text-[var(--text-primary)]">
                 {profile.initials}
               </span>
               <span className="text-base font-bold text-[var(--text-primary)]">

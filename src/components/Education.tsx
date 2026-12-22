@@ -27,13 +27,13 @@ export function Education() {
                 transition={{ duration: 0.4, delay: idx * 0.08 }}
                 className={`glass-card rounded-2xl p-6 ${
                   edu.primary
-                    ? "border-indigo-500/35 bg-gradient-to-br from-indigo-500/10 via-[var(--bg-card)] to-transparent"
+                    ? "border-violet-500/35 bg-gradient-to-br from-violet-500/10 via-[var(--bg-card)] to-transparent"
                     : ""
                 }`}
               >
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="flex items-start gap-3">
-                    <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-500/25 bg-indigo-500/10 text-indigo-400">
+                    <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-violet-500/25 bg-violet-500/10 text-violet-400">
                       <GraduationCap className="h-5 w-5" />
                     </div>
                     <div>
@@ -41,7 +41,7 @@ export function Education() {
                         {edu.degree}
                       </h3>
                       {edu.specialization ? (
-                        <p className="mt-0.5 text-sm font-medium text-indigo-400 light:text-indigo-600">
+                        <p className="mt-0.5 text-sm font-medium text-violet-400 light:text-violet-600">
                           {edu.specialization}
                         </p>
                       ) : null}
@@ -71,7 +71,7 @@ export function Education() {
                   <ul className="mt-4 space-y-1.5 border-t border-[var(--border-subtle)] pt-4 text-xs leading-relaxed text-[var(--text-secondary)]">
                     {edu.highlights.map((item, i) => (
                       <li key={i} className="flex items-start gap-2">
-                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-400" />
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-violet-400" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -91,7 +91,7 @@ export function Education() {
               className="glass-card rounded-2xl p-6"
             >
               <div className="mb-5 flex items-center gap-2.5">
-                <Award className="h-5 w-5 text-emerald-400" />
+                <Award className="h-5 w-5 text-pink-400" />
                 <h3 className="text-lg font-bold text-[var(--text-primary)]">
                   Certifications
                 </h3>
@@ -104,7 +104,7 @@ export function Education() {
                     className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/60 p-4 transition-colors hover:border-[var(--border-strong)]"
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-[11px] font-medium uppercase tracking-wider text-indigo-400 light:text-indigo-600">
+                      <span className="font-mono text-[11px] font-medium uppercase tracking-wider text-violet-400 light:text-violet-600">
                         {cert.type}
                       </span>
                       <span className="font-mono text-xs text-[var(--text-muted)]">

@@ -63,7 +63,7 @@ export function About() {
                   transition={{ duration: 0.4, delay: idx * 0.07 }}
                   className="glass-card group rounded-2xl p-5 transition-all hover:-translate-y-1"
                 >
-                  <div className="mb-3.5 flex h-10 w-10 items-center justify-center rounded-xl border border-indigo-500/25 bg-indigo-500/10 text-indigo-400 transition-colors group-hover:bg-indigo-500/20">
+                  <div className="mb-3.5 flex h-10 w-10 items-center justify-center rounded-xl border border-violet-500/25 bg-violet-500/10 text-violet-400 transition-colors group-hover:bg-violet-500/20">
                     <Icon className="h-5 w-5" />
                   </div>
                   <h3 className="text-base font-semibold text-[var(--text-primary)]">

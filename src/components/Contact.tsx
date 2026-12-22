@@ -132,7 +132,7 @@ export function Contact() {
               href={`mailto:${profile.email}`}
               className="glass-card flex items-center gap-4 rounded-2xl p-5 transition-all hover:-translate-y-0.5"
             >
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-indigo-500/25 bg-indigo-500/10 text-indigo-400">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-violet-500/25 bg-violet-500/10 text-violet-400">
                 <Mail className="h-5 w-5" />
               </div>
               <div className="min-w-0">
@@ -184,7 +184,7 @@ export function Contact() {
             </a>
 
             <div className="glass-card flex items-center gap-4 rounded-2xl p-5">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-emerald-500/25 bg-emerald-500/10 text-emerald-400">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-pink-500/25 bg-pink-500/10 text-pink-400">
                 <MapPin className="h-5 w-5" />
               </div>
               <div>
@@ -225,7 +225,7 @@ export function Contact() {
                     setForm((prev) => ({ ...prev, name: e.target.value }))
                   }
                   placeholder="Your full name"
-                  className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-indigo-500 focus:outline-none"
+                  className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-violet-500 focus:outline-none"
                 />
                 {errors.name ? (
                   <p className="mt-1 text-xs text-rose-400">{errors.name}</p>
@@ -248,7 +248,7 @@ export function Contact() {
                     setForm((prev) => ({ ...prev, email: e.target.value }))
                   }
                   placeholder="you@company.com"
-                  className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-indigo-500 focus:outline-none"
+                  className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-violet-500 focus:outline-none"
                 />
                 {errors.email ? (
                   <p className="mt-1 text-xs text-rose-400">{errors.email}</p>
@@ -272,7 +272,7 @@ export function Contact() {
                   setForm((prev) => ({ ...prev, subject: e.target.value }))
                 }
                 placeholder="Opportunity / Project Collaboration"
-                className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-violet-500 focus:outline-none"
               />
               {errors.subject ? (
                 <p className="mt-1 text-xs text-rose-400">{errors.subject}</p>
@@ -295,7 +295,7 @@ export function Contact() {
                   setForm((prev) => ({ ...prev, message: e.target.value }))
                 }
                 placeholder="Write your message here..."
-                className="w-full resize-none rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-indigo-500 focus:outline-none"
+                className="w-full resize-none rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-primary)]/70 px-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-violet-500 focus:outline-none"
               />
               {errors.message ? (
                 <p className="mt-1 text-xs text-rose-400">{errors.message}</p>
@@ -328,7 +328,7 @@ export function Contact() {
               <button
                 type="submit"
                 disabled={status === "submitting"}
-                className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/20 transition-all hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-60"
+                className="inline-flex items-center gap-2 rounded-xl bg-violet-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-violet-500/20 transition-all hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === "submitting" ? (
                   <>

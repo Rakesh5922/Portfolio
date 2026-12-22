@@ -99,7 +99,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="min-h-screen antialiased selection:bg-indigo-500/30">
+      <body className="min-h-screen antialiased selection:bg-violet-500/30">
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>

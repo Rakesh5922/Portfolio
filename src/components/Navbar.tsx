@@ -61,7 +61,7 @@ export function Navbar() {
           className="group flex items-center gap-2.5 focus:outline-none"
           aria-label={`${profile.name} Home`}
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-indigo-500/30 bg-gradient-to-br from-indigo-500/20 to-emerald-500/15 font-mono text-sm font-bold tracking-tight text-[var(--text-primary)] transition-transform duration-200 group-hover:scale-105">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-violet-500/30 bg-gradient-to-br from-violet-500/20 to-pink-500/15 font-mono text-sm font-bold tracking-tight text-[var(--text-primary)] transition-transform duration-200 group-hover:scale-105">
             {profile.initials}
           </span>
           <span className="hidden text-sm font-semibold tracking-tight text-[var(--text-primary)] sm:inline-block">
@@ -80,7 +80,7 @@ export function Navbar() {
                 href={item.href}
                 className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-indigo-500/12 text-indigo-400 light:text-indigo-600"
+                    ? "bg-violet-500/12 text-violet-400 light:text-violet-600"
                     : "text-[var(--text-secondary)] hover:bg-[var(--bg-card)] hover:text-[var(--text-primary)]"
                 }`}
               >
@@ -135,7 +135,7 @@ export function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className={`rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors ${
                     isActive
-                      ? "bg-indigo-500/12 text-indigo-400 light:text-indigo-600"
+                      ? "bg-violet-500/12 text-violet-400 light:text-violet-600"
                       : "text-[var(--text-secondary)] hover:bg-[var(--bg-card)] hover:text-[var(--text-primary)]"
                   }`}
                 >
