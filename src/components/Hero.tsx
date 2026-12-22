@@ -218,14 +218,19 @@ export function Hero({ hasResumePdf }: HeroProps) {
               <div className="pointer-events-none absolute -bottom-20 -left-20 h-48 w-48 rounded-full bg-pink-500/15 blur-3xl" />
 
               {/* Profile Image or Minimalist Monogram Placeholder */}
-              <div className="relative mx-auto flex aspect-[21/32] max-w-[240px] items-center justify-center overflow-hidden rounded-2xl border border-[var(--border-strong)] bg-gradient-to-br from-violet-500/15 via-[var(--bg-secondary)] to-pink-500/10 sm:max-w-[260px]">
+              <div
+                className={`relative mx-auto flex max-w-[260px] items-center justify-center overflow-hidden rounded-2xl border border-[var(--border-strong)] bg-gradient-to-br from-violet-500/15 via-[var(--bg-secondary)] to-pink-500/10 sm:max-w-[280px] ${
+                  profile.avatarImage ? "" : "aspect-square"
+                }`}
+              >
                 {profile.avatarImage ? (
                   <Image
                     src={profile.avatarImage}
                     alt={`${profile.name} profile photo`}
-                    fill
-                    sizes="(max-width: 640px) 240px, 260px"
-                    className="object-cover object-center"
+                    width={1199}
+                    height={1135}
+                    sizes="(max-width: 640px) 260px, 280px"
+                    className="block h-auto w-full"
                     priority
                   />
                 ) : (
