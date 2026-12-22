@@ -82,7 +82,7 @@ export const profile: ProfileData = {
       icon: "rocket",
     },
   ],
-  avatarImage: null,
+  avatarImage: "/images/profile.jpg",
   resumePdfPath: "/resume.pdf",
   socials: [
     {
